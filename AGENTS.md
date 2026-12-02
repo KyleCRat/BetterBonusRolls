@@ -1,15 +1,15 @@
 # BetterBonusRolls development guidance
 
-- Target only Mainline WoW Interface `120105` and Lua 5.1.
+- Target Mainline WoW Interface `120107` with Lua 5.1. Keep support for `120105`.
 - Verify uncertain APIs against the local BlizzardInterfaceCode export matching the target client build.
 - Keep gameplay settings and loot history character-specific in
   `BetterBonusRollsDB`. Changelog preferences and read status are account-wide
   in `BetterBonusRollsAccountDB`. Access both through LibSimpleDB.
 - Keep LibModernSettings, LibSimpleDB, and LibChangelog pinned git submodules;
   embed LibStub locally. Align submodule commits with released `.pkgmeta` tags.
-- LibChangelog 1.0.1 requires LibModernSettings 1.10.0 or newer. Keep LMS at
-  `Libs/LibModernSettings-1.0`, including its Media directory, so its embedded
-  texture paths resolve without another addon providing the library.
+- LibChangelog 1.0.1 requires LibModernSettings 1.10.0 or newer. Embed LMS
+  1.13.0 at `Libs/LibModernSettings-1.0` with its Media directory so its
+  textures load when BetterBonusRolls is the only addon providing the library.
 - Preserve Dungeon Journal and current-season ordering instead of sorting labels alphabetically.
 - Treat secret values as opaque. Test them with `issecretvalue` before comparison, formatting, indexing, arithmetic, or branching.
 
@@ -98,11 +98,12 @@
   Apply formatting with `stylua --verify .`; add `--respect-ignores` when passing
   individual files. These checks cover all owned addon Lua and existing tests.
   Development-only configuration is excluded from release packages.
-- Library lint migrations are being completed elsewhere to avoid repeating
-  the work. Verification is temporarily deferred for the current pins:
-  LibModernSettings 1.10.0, LibSimpleDB 2.0.0, and LibChangelog 1.0.1.
-  Leave their code and pins untouched during this addon-only migration.
-  These are per-library deferrals, not permanent lint exemptions.
+- The root StyLua check includes LibModernSettings. From
+  `Libs/LibModernSettings-1.0`, also run `stylua --check .`, `selene .`,
+  Lua 5.1 syntax checks, `lua tests/run.lua`, and
+  `pwsh -NoProfile -File tests/icon_names.ps1`.
+- StyLua and Selene checks remain deferred for LibSimpleDB 2.0.0 and
+  LibChangelog 1.0.1 while their owning repositories complete the lint work.
 - When adopting a linted release of each maintained library, remove its
   `.styluaignore` entry in the same update. Do not restore a blanket `Libs/**`
   exclusion: StyLua reads ancestor ignores even when run inside a submodule.

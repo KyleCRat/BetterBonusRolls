@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120105, 120107
 ## Title: BetterBonusRolls
 ## Notes: Safely filters bonus-roll offers and confirms every roll.
 ## IconTexture: Interface\AddOns\BetterBonusRolls\ICON.tga

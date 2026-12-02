@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Added Retail 12.1.7 support and updated the bundled settings library to handle
+  notifications when Blizzard restricts a frame's display layer.
+
 ## [12.1.5-8] - 2026-11-04
 
 ### Fixed

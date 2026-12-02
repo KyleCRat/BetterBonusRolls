@@ -3,10 +3,9 @@ exclude = [
     # Upstream/vendor libraries retain their own policy.
     "Libs/LibStub/**",
     "Libs/LibDBIcon-1.0/**",
-    # Current maintained-library pins are temporarily deferred; see AGENTS.md.
-    # After adopting linted releases, run Selene from each library's root.
-    # These exclusions then only separate library globals from the addon config.
+    # LMS uses its own WoW globals. Run Selene from its root as well.
     "Libs/LibModernSettings-1.0/**",
+    # Current maintained-library pins are temporarily deferred; see AGENTS.md.
     "Libs/LibSimpleDB/**",
     "Libs/LibChangelog-1.0/**",
     "Changelog/ReleaseNotes.lua",
