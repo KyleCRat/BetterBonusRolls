@@ -1,10 +1,10 @@
-## Interface: 120105, 120107
+## Interface: 120107
 ## Title: BetterBonusRolls
 ## Notes: Safely filters bonus-roll offers and confirms every roll.
 ## IconTexture: Interface\AddOns\BetterBonusRolls\ICON.tga
 ## AddonCompartmentFunc: BetterBonusRolls_OnAddonCompartmentClick
 ## Author: Yvairel
-## Version: 12.1.5-8
+## Version: 12.1.7-9
 ## SavedVariables: BetterBonusRollsAccountDB
 ## SavedVariablesPerCharacter: BetterBonusRollsDB
 ## OptionalDeps: BonusRollConfirm, BonusRollGate

@@ -33,6 +33,7 @@ ignore:
   - "Libs/LibModernSettings-1.0/tools"
   - "Libs/LibModernSettings-1.0/Media/Textures/common-button-tertiary-square-mask.afphoto"
   - "Libs/LibModernSettings-1.0/Media/Textures/common-header-tab/common-header-tab-atlas.afphoto"
+  - "Libs/LibSimpleDB/TODO.md"
   - "Libs/LibSimpleDB/benchmarks"
   - "Libs/LibSimpleDB/tests"
   - "Libs/LibChangelog-1.0/AGENTS.md"

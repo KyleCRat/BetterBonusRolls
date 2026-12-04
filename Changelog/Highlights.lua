@@ -1,6 +1,12 @@
 local _, NS = ...
 
 NS.ChangelogHighlights = {
+    ["12.1.7-9"] = {
+        {
+            title = "Retail 12.1.7 support",
+            body = "BetterBonusRolls supports Retail 12.1.7. Settings notifications use a fallback layer when Blizzard restricts a window's display layer.",
+        },
+    },
     ["12.1.5-8"] = {
         {
             title = "Hidden-offer reminders repeat less often",

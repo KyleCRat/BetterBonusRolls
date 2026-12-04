@@ -1,6 +1,6 @@
 # BetterBonusRolls development guidance
 
-- Target Mainline WoW Interface `120107` with Lua 5.1. Keep support for `120105`.
+- Support only Retail WoW 12.1.7 (Mainline Interface `120107`) with Lua 5.1.
 - Verify uncertain APIs against the local BlizzardInterfaceCode export matching the target client build.
 - Keep gameplay settings and loot history character-specific in
   `BetterBonusRollsDB`. Changelog preferences and read status are account-wide
